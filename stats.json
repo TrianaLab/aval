@@ -1,7 +1,7 @@
 {
   "version": "aval.trianalab.io/stats-report/v1",
   "registry": "ghcr.io/trianalab/aval-stats",
-  "since": "2026-10-30T22:52:39.01888134Z",
+  "since": "2026-10-31T04:09:12.819392435Z",
   "total": {
     "runs": 234,
     "reused": 29,
@@ -72,5 +72,5 @@
     }
   ],
   "skipped": 0,
-  "generatedAt": "2026-11-29T22:53:22Z"
+  "generatedAt": "2026-11-30T04:10:39Z"
 }
