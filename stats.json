@@ -1,53 +1,53 @@
 {
   "version": "aval.trianalab.io/stats-report/v1",
   "registry": "ghcr.io/trianalab/aval-stats",
-  "since": "2026-11-08T00:46:06.186866975Z",
+  "since": "2026-11-08T11:51:05.683062437Z",
   "total": {
-    "runs": 206,
-    "reused": 25,
-    "hitRate": 0.12135922330097088,
+    "runs": 201,
+    "reused": 23,
+    "hitRate": 0.11442786069651742,
     "misses": {
-      "noTrustedResult": 129,
+      "noTrustedResult": 128,
       "error": 0,
-      "verifiedNotReused": 52
+      "verifiedNotReused": 50
     },
     "verificationFailures": 0,
     "shadowFalseHits": 0,
-    "testDurationMs": 13391097,
-    "savedDurationMs": 1877541
+    "testDurationMs": 13252825,
+    "savedDurationMs": 1761597
   },
   "tests": [
     {
       "testId": "aval-e2e",
       "stats": {
-        "runs": 103,
-        "reused": 25,
-        "hitRate": 0.24271844660194175,
+        "runs": 100,
+        "reused": 23,
+        "hitRate": 0.23,
         "misses": {
-          "noTrustedResult": 78,
+          "noTrustedResult": 77,
           "error": 0,
           "verifiedNotReused": 0
         },
         "verificationFailures": 0,
         "shadowFalseHits": 0,
-        "testDurationMs": 6219713,
-        "savedDurationMs": 1877541
+        "testDurationMs": 6180145,
+        "savedDurationMs": 1761597
       }
     },
     {
       "testId": "aval-engine",
       "stats": {
-        "runs": 103,
+        "runs": 101,
         "reused": 0,
         "hitRate": 0,
         "misses": {
           "noTrustedResult": 51,
           "error": 0,
-          "verifiedNotReused": 52
+          "verifiedNotReused": 50
         },
         "verificationFailures": 0,
         "shadowFalseHits": 0,
-        "testDurationMs": 7171384,
+        "testDurationMs": 7072680,
         "savedDurationMs": 0
       }
     }
@@ -56,21 +56,21 @@
     {
       "repository": "TrianaLab/aval",
       "stats": {
-        "runs": 206,
-        "reused": 25,
-        "hitRate": 0.12135922330097088,
+        "runs": 201,
+        "reused": 23,
+        "hitRate": 0.11442786069651742,
         "misses": {
-          "noTrustedResult": 129,
+          "noTrustedResult": 128,
           "error": 0,
-          "verifiedNotReused": 52
+          "verifiedNotReused": 50
         },
         "verificationFailures": 0,
         "shadowFalseHits": 0,
-        "testDurationMs": 13391097,
-        "savedDurationMs": 1877541
+        "testDurationMs": 13252825,
+        "savedDurationMs": 1761597
       }
     }
   ],
   "skipped": 0,
-  "generatedAt": "2026-12-08T00:48:12Z"
+  "generatedAt": "2026-12-08T11:52:26Z"
 }
